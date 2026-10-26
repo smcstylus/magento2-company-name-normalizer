@@ -1,0 +1,38 @@
+Checkout persistence,Enregistrement au paiement
+Leading-prefix removal,Suppression du préfixe initial
+"Removes a configured literal prefix only at the beginning of a checkout company name, including the final quote-to-order conversion. The built-in SC rule accepts a following space or dot.","Supprime un préfixe littéral configuré uniquement au début du nom de société saisi au paiement, y compris lors de la conversion finale du panier en commande. La règle SC par défaut accepte un espace ou un point après elle."
+Store View overrides,Surcharges par vue de magasin
+"Set a default rule once, then override the enabled state or prefixes only for the Store Views that need different handling.","Définissez une règle par défaut une fois, puis surchargez l'état activé ou les préfixes uniquement pour les vues de magasin qui en ont besoin."
+"Set the default, then override exceptions","Définir la valeur par défaut, puis les exceptions"
+Use Magento’s Store View selector to set a default rule or uncheck Use Default Config for a Store View that needs different prefixes.,"Utilisez le sélecteur de vue de magasin de Magento pour définir une règle par défaut, ou décochez Use Default Config pour une vue qui a besoin d'autres préfixes."
+Open settings,Ouvrir les réglages
+Use literal prefixes,Utiliser des préfixes littéraux
+"Enter one simple prefix per line or comma-separated. Regex is intentionally not supported, so a configuration typo cannot alter unrelated names.","Saisissez un préfixe simple par ligne ou séparés par des virgules. Les expressions régulières ne sont volontairement pas prises en charge, pour qu'une faute de configuration ne puisse pas modifier des noms sans rapport."
+What it changes,Ce qu'il modifie
+"The module adjusts only the `company` value in checkout billing and shipping addresses. It runs before quote persistence and again when Magento converts a quote address into an order address, covering checkout flows that save addresses differently.","Le module ne modifie que la valeur `company` des adresses de facturation et de livraison au paiement. Il s'exécute avant l'enregistrement du panier et à nouveau quand Magento convertit une adresse du panier en adresse de commande, pour couvrir les parcours de paiement qui enregistrent les adresses autrement."
+"It does not edit an existing customer address-book record, a customer profile, product data, or company names that do not start with a configured prefix.","Il ne modifie pas une adresse existante du carnet du client, le profil client, les données produit ni les noms de société qui ne commencent pas par un préfixe configuré."
+Prefixes,Préfixes
+"Enter literal text, one item per line or separated by commas: `SC, Ltd` is equivalent to two lines. Matching is case-insensitive, so write `Ltd` once rather than `Ltd`, `LTD` and `ltd`. Regex is deliberately unavailable: it is harder to audit and an unsafe pattern could change names that were never intended to match.","Saisissez du texte littéral, un élément par ligne ou séparés par des virgules : `SC, Ltd` équivaut à deux lignes. La comparaison ignore la casse : écrivez `Ltd` une seule fois plutôt que `Ltd`, `LTD` et `ltd`. Les expressions régulières sont volontairement absentes : elles sont plus difficiles à vérifier et un motif risqué pourrait modifier des noms qui n'étaient pas visés."
+Input,Saisie
+With prefix SC,Avec le préfixe SC
+Unchanged,Inchangé
+"The dotted form is a different prefix: `SC` leaves `S.C. Company SRL` unchanged. To clean it too, add `S.C.` as its own entry, for example `SC, S.C.`.","La forme avec points est un autre préfixe : `SC` laisse `S.C. Company SRL` inchangé. Pour la nettoyer aussi, ajoutez `S.C.` comme entrée distincte, par exemple `SC, S.C.`."
+Store View rules,Règles par vue de magasin
+"At Default Config, set the shared enabled state and prefix list.","Dans Default Config, définissez l'état activé commun et la liste des préfixes."
+Choose a Store View in Magento’s scope selector.,Choisissez une vue de magasin dans le sélecteur de portée de Magento.
+"For a different rule, uncheck Use Default Config beside the field and save that Store View’s value.","Pour une autre règle, décochez Use Default Config à côté du champ et enregistrez la valeur de cette vue de magasin."
+"A Store View inherits the default values until it explicitly overrides them. The actual quote store view controls the decision, including REST guest checkout requests.","Une vue de magasin hérite des valeurs par défaut jusqu'à ce qu'elle les surcharge explicitement. C'est la vue de magasin réelle du panier qui décide, y compris pour les requêtes REST de paiement invité."
+SMCstylus Company Name Normalizer - About,SMCstylus Company Name Normalizer - À propos
+SMCstylus Company Name Normalizer - Help,SMCstylus Company Name Normalizer - Aide
+SMCstylus Company Name Normalizer,SMCstylus Company Name Normalizer
+Checkout company names,Noms de société au paiement
+Enable company-name normalization,Activer la normalisation du nom de société
+"Set a default value, then override it for any Store View from the Magento scope selector. When enabled, the configured leading legal-form prefix is removed immediately before Magento persists a checkout billing or shipping address.","Définissez une valeur par défaut, puis surchargez-la pour n'importe quelle vue de magasin depuis le sélecteur de portée de Magento. Une fois activé, le préfixe de forme juridique configuré est retiré du début du nom juste avant que Magento enregistre une adresse de facturation ou de livraison du paiement."
+Prefixes to remove,Préfixes à supprimer
+"Plain text only: enter one prefix per line or separate them with commas, for example <code>SC, Ltd</code> or one value per line. Matching is case-insensitive, so <code>Ltd</code>, <code>LTD</code> and <code>ltd</code> are the same rule. Matching is only at the beginning of the company name. <code>SC</code> matches <code>SC Company SRL</code>, <code>SC. Company SRL</code> and <code>SC.Company SRL</code>; it does not change <code>SCA Company SRL</code>. The dotted form is a separate entry: add <code>S.C.</code> to clean <code>S.C. Company SRL</code> too.","Texte simple uniquement : saisissez un préfixe par ligne ou séparez-les par des virgules, par exemple <code>SC, Ltd</code> ou une valeur par ligne. La comparaison ignore la casse, donc <code>Ltd</code>, <code>LTD</code> et <code>ltd</code> sont la même règle. La correspondance se fait uniquement au début du nom de société. <code>SC</code> correspond à <code>SC Company SRL</code>, <code>SC. Company SRL</code> et <code>SC.Company SRL</code> ; il ne modifie pas <code>SCA Company SRL</code>. La forme avec points est une entrée distincte : ajoutez <code>S.C.</code> pour nettoyer aussi <code>S.C. Company SRL</code>."
+Company Name Normalizer,Company Name Normalizer
+Settings,Réglages
+Help,Aide
+About,À propos
+Configuration,Configuration
+"Company Name Normalizer","Company Name Normalizer"

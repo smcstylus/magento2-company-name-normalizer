@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_CompanyNameNormalizer
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-company-name-normalizer
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <section id="smc_company_name_normalizer" translate="label" sortOrder="180" showInDefault="1" showInWebsite="0" showInStore="1">
+            <label>Company Name Normalizer</label>
+            <tab>smcstylus</tab>
+            <resource>SMCstylus_CompanyNameNormalizer::config</resource>
+            <group id="general" translate="label" sortOrder="10" showInDefault="1" showInWebsite="0" showInStore="1">
+                <label>Checkout company names</label>
+                <field id="enabled" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="0" showInStore="1">
+                    <label>Enable company-name normalization</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>Set a default value, then override it for any Store View from the Magento scope selector. When enabled, the configured leading legal-form prefix is removed immediately before Magento persists a checkout billing or shipping address.</comment>
+                </field>
+                <field id="prefixes" translate="label comment" type="textarea" sortOrder="20" showInDefault="1" showInWebsite="0" showInStore="1">
+                    <label>Prefixes to remove</label>
+                    <comment><![CDATA[Plain text only: enter one prefix per line or separate them with commas, for example <code>SC, Ltd</code> or one value per line. Matching is case-insensitive, so <code>Ltd</code>, <code>LTD</code> and <code>ltd</code> are the same rule. Matching is only at the beginning of the company name. <code>SC</code> matches <code>SC Company SRL</code>, <code>SC. Company SRL</code> and <code>SC.Company SRL</code>; it does not change <code>SCA Company SRL</code>. The dotted form is a separate entry: add <code>S.C.</code> to clean <code>S.C. Company SRL</code> too.]]></comment>
+                    <depends>
+                        <field id="enabled">1</field>
+                    </depends>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>

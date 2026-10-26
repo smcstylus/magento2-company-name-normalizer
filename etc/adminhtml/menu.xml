@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_CompanyNameNormalizer
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-company-name-normalizer
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">
+    <menu>
+        <add id="SMCstylus_CompanyNameNormalizer::root"
+             title="Company Name Normalizer"
+             module="SMCstylus_CompanyNameNormalizer"
+             parent="SMCstylus_MainCore::root"
+             sortOrder="180"
+             resource="Magento_Backend::admin"/>
+        <add id="SMCstylus_CompanyNameNormalizer::config"
+             title="Settings"
+             module="SMCstylus_CompanyNameNormalizer"
+             parent="SMCstylus_CompanyNameNormalizer::root"
+             action="adminhtml/system_config/edit/section/smc_company_name_normalizer"
+             sortOrder="10"
+             resource="SMCstylus_CompanyNameNormalizer::config"/>
+        <add id="SMCstylus_CompanyNameNormalizer::help"
+             title="Help"
+             module="SMCstylus_CompanyNameNormalizer"
+             parent="SMCstylus_CompanyNameNormalizer::root"
+             action="smccompanynamenormalizer/help/index"
+             sortOrder="20"
+             resource="SMCstylus_CompanyNameNormalizer::help"/>
+        <add id="SMCstylus_CompanyNameNormalizer::about"
+             title="About"
+             module="SMCstylus_CompanyNameNormalizer"
+             parent="SMCstylus_CompanyNameNormalizer::root"
+             action="smccompanynamenormalizer/about/index"
+             sortOrder="30"
+             resource="SMCstylus_CompanyNameNormalizer::about"/>
+    </menu>
+</config>

@@ -1,0 +1,57 @@
+{
+  "name": "smcstylus/module-company-name-normalizer",
+  "description": "SMCstylus Company Name Normalizer (Magento 2) – Normalizes configured legal-form prefixes in checkout company names before persistence.",
+  "type": "magento2-module",
+  "version": "1.1.7",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.1",
+    "magento/framework": "*",
+    "magento/module-checkout": "*",
+    "magento/module-quote": "*",
+    "smcstylus/module-main-core": ">=1.8.4"
+  },
+  "autoload": {
+    "files": [
+      "registration.php"
+    ],
+    "psr-4": {
+      "SMCstylus\\CompanyNameNormalizer\\": ""
+    }
+  },
+  "support": {
+    "issues": "https://github.com/smcstylus/magento2-company-name-normalizer/issues",
+    "source": "https://github.com/smcstylus/magento2-company-name-normalizer"
+  },
+  "homepage": "https://github.com/smcstylus/magento2-company-name-normalizer",
+  "extra": {
+    "smcstylus": {
+      "release_date": "2026-10-26",
+      "urls": {
+        "repository": "https://github.com/smcstylus/magento2-company-name-normalizer",
+        "docs": "https://github.com/smcstylus/magento2-company-name-normalizer#readme",
+        "changelog": "https://github.com/smcstylus/magento2-company-name-normalizer/blob/main/CHANGELOG.md"
+      },
+      "magento": {
+        "min": "2.4.5",
+        "maxTested": "2.4.6-p15"
+      },
+      "php": {
+        "min": "8.1",
+        "maxTested": "8.2"
+      },
+      "requires": [
+        "SMCstylus_MainCore>=1.8.4"
+      ],
+      "keywords": [
+        "magento2",
+        "checkout",
+        "company name",
+        "legal form",
+        "normalization",
+        "b2b",
+        "smcstylus"
+      ]
+    }
+  }
+}

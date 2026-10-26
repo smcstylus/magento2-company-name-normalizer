@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_CompanyNameNormalizer
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-company-name-normalizer
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <type name="Magento\Checkout\Model\ShippingInformationManagement">
+        <plugin name="smcstylus_company_name_normalizer_shipping_information"
+                type="SMCstylus\CompanyNameNormalizer\Plugin\NormalizeShippingInformation"
+                sortOrder="5"/>
+    </type>
+    <type name="Magento\Quote\Model\BillingAddressManagement">
+        <plugin name="smcstylus_company_name_normalizer_billing_address"
+                type="SMCstylus\CompanyNameNormalizer\Plugin\NormalizeBillingAddress"
+                sortOrder="5"/>
+    </type>
+    <type name="Magento\Quote\Model\Quote\Address\ToOrderAddress">
+        <plugin name="smcstylus_company_name_normalizer_order_address"
+                type="SMCstylus\CompanyNameNormalizer\Plugin\NormalizeOrderAddress"
+                sortOrder="5"/>
+    </type>
+</config>

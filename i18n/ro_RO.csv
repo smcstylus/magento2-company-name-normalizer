@@ -1,0 +1,38 @@
+Checkout persistence,Salvarea la checkout
+Leading-prefix removal,Eliminarea prefixului de la început
+"Removes a configured literal prefix only at the beginning of a checkout company name, including the final quote-to-order conversion. The built-in SC rule accepts a following space or dot.","Elimină un prefix literal configurat doar de la începutul numelui firmei din checkout, inclusiv la conversia finală din quote în comandă. Regula implicită SC acceptă după ea un spațiu sau un punct."
+Store View overrides,Suprascrieri pe Store View
+"Set a default rule once, then override the enabled state or prefixes only for the Store Views that need different handling.","Setezi o regulă implicită o dată, apoi suprascrii starea activă sau prefixele doar pentru Store View-urile care au nevoie de altceva."
+"Set the default, then override exceptions","Setează valoarea implicită, apoi excepțiile"
+Use Magento’s Store View selector to set a default rule or uncheck Use Default Config for a Store View that needs different prefixes.,"Folosește selectorul de Store View din Magento ca să setezi o regulă implicită, sau debifează Use Default Config pentru un Store View care are nevoie de alte prefixe."
+Open settings,Deschide setările
+Use literal prefixes,Folosește prefixe literale
+"Enter one simple prefix per line or comma-separated. Regex is intentionally not supported, so a configuration typo cannot alter unrelated names.","Introdu câte un prefix simplu pe linie sau separate prin virgulă. Regex-ul nu e acceptat intenționat, ca o greșeală de configurare să nu poată schimba nume care n-au legătură."
+What it changes,Ce modifică
+"The module adjusts only the `company` value in checkout billing and shipping addresses. It runs before quote persistence and again when Magento converts a quote address into an order address, covering checkout flows that save addresses differently.","Modulul schimbă doar valoarea `company` din adresele de facturare și livrare din checkout. Rulează înainte de salvarea quote-ului și încă o dată când Magento transformă o adresă din quote în adresă de comandă, ca să acopere fluxurile de checkout care salvează adresele altfel."
+"It does not edit an existing customer address-book record, a customer profile, product data, or company names that do not start with a configured prefix.","Nu modifică o adresă existentă din agenda clientului, profilul clientului, datele produselor sau numele de firmă care nu încep cu un prefix configurat."
+Prefixes,Prefixe
+"Enter literal text, one item per line or separated by commas: `SC, Ltd` is equivalent to two lines. Matching is case-insensitive, so write `Ltd` once rather than `Ltd`, `LTD` and `ltd`. Regex is deliberately unavailable: it is harder to audit and an unsafe pattern could change names that were never intended to match.","Introdu text literal, câte un element pe linie sau separate prin virgulă: `SC, Ltd` e echivalent cu două linii. Potrivirea nu ține cont de majuscule, deci scrii `Ltd` o singură dată, nu `Ltd`, `LTD` și `ltd`. Regex-ul lipsește intenționat: e greu de verificat, iar un model nesigur ar putea schimba nume care nu trebuiau atinse."
+Input,Valoare introdusă
+With prefix SC,Cu prefixul SC
+Unchanged,Neschimbat
+"The dotted form is a different prefix: `SC` leaves `S.C. Company SRL` unchanged. To clean it too, add `S.C.` as its own entry, for example `SC, S.C.`.","Forma cu puncte e un prefix diferit: `SC` lasă `S.C. Company SRL` neschimbat. Ca s-o cureți și pe ea, adaugă `S.C.` ca intrare separată, de exemplu `SC, S.C.`."
+Store View rules,Reguli pe Store View
+"At Default Config, set the shared enabled state and prefix list.","La Default Config, setează starea activă comună și lista de prefixe."
+Choose a Store View in Magento’s scope selector.,Alege un Store View din selectorul de scope al Magento.
+"For a different rule, uncheck Use Default Config beside the field and save that Store View’s value.","Pentru altă regulă, debifează Use Default Config lângă câmp și salvează valoarea acelui Store View."
+"A Store View inherits the default values until it explicitly overrides them. The actual quote store view controls the decision, including REST guest checkout requests.","Un Store View moștenește valorile implicite până când le suprascrie explicit. Decide store view-ul real al quote-ului, inclusiv la cererile REST de checkout pentru vizitatori."
+SMCstylus Company Name Normalizer - About,SMCstylus Company Name Normalizer - Despre
+SMCstylus Company Name Normalizer - Help,SMCstylus Company Name Normalizer - Ajutor
+SMCstylus Company Name Normalizer,SMCstylus Company Name Normalizer
+Checkout company names,Numele firmelor la checkout
+Enable company-name normalization,Activează normalizarea numelui firmei
+"Set a default value, then override it for any Store View from the Magento scope selector. When enabled, the configured leading legal-form prefix is removed immediately before Magento persists a checkout billing or shipping address.","Setează o valoare implicită, apoi suprascrie-o pentru orice Store View din selectorul de scope al Magento. Când e activat, prefixul de formă juridică configurat e eliminat de la începutul numelui chiar înainte ca Magento să salveze o adresă de facturare sau de livrare din checkout."
+Prefixes to remove,Prefixe de eliminat
+"Plain text only: enter one prefix per line or separate them with commas, for example <code>SC, Ltd</code> or one value per line. Matching is case-insensitive, so <code>Ltd</code>, <code>LTD</code> and <code>ltd</code> are the same rule. Matching is only at the beginning of the company name. <code>SC</code> matches <code>SC Company SRL</code>, <code>SC. Company SRL</code> and <code>SC.Company SRL</code>; it does not change <code>SCA Company SRL</code>. The dotted form is a separate entry: add <code>S.C.</code> to clean <code>S.C. Company SRL</code> too.","Doar text simplu: introdu câte un prefix pe linie sau separă-le prin virgulă, de exemplu <code>SC, Ltd</code> sau câte o valoare pe linie. Potrivirea nu ține cont de majuscule, deci <code>Ltd</code>, <code>LTD</code> și <code>ltd</code> sunt aceeași regulă. Potrivirea se face doar la începutul numelui firmei. <code>SC</code> se potrivește cu <code>SC Company SRL</code>, <code>SC. Company SRL</code> și <code>SC.Company SRL</code>; nu schimbă <code>SCA Company SRL</code>. Forma cu puncte e o intrare separată: adaugă <code>S.C.</code> ca să cureți și <code>S.C. Company SRL</code>."
+Company Name Normalizer,Company Name Normalizer
+Settings,Setări
+Help,Ajutor
+About,Despre
+Configuration,Configurare
+"Company Name Normalizer","Company Name Normalizer"
